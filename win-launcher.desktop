@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=启动Windows
+Name[zh_CN]=启动Windows
+GenericName=虚拟机启动器
+Comment=设置核心数与内存并启动 Windows 虚拟机
+Exec=win-launcher
+Icon=win-launcher
+Terminal=false
+Categories=System;
+Keywords=windows;vm;libvirt;qemu;virtual machine;
+StartupWMClass=com.local.winlauncher

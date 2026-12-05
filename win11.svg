@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="win11" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#63d3ff"/>
+      <stop offset="0.45" stop-color="#1fa2ee"/>
+      <stop offset="1" stop-color="#0063b1"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#win11)">
+    <rect x="24" y="24" width="100" height="100" rx="9"/>
+    <rect x="132" y="24" width="100" height="100" rx="9"/>
+    <rect x="24" y="132" width="100" height="100" rx="9"/>
+    <rect x="132" y="132" width="100" height="100" rx="9"/>
+  </g>
+  <g fill="url(#sheen)">
+    <rect x="24" y="24" width="100" height="100" rx="9"/>
+    <rect x="132" y="24" width="100" height="100" rx="9"/>
+    <rect x="24" y="132" width="100" height="100" rx="9"/>
+    <rect x="132" y="132" width="100" height="100" rx="9"/>
+  </g>
+</svg>

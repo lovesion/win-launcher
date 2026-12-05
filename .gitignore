@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.bak
+# 本机内部资料与截图（含旧预设名），不随公开仓库分发
+重做-*.md
+screenshot-*.png
